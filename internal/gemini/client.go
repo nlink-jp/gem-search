@@ -32,9 +32,9 @@ type Response struct {
 
 // Client wraps the Vertex AI Gemini client with Grounding enabled.
 type Client struct {
-	inner    *genai.Client
-	model    string
-	http     *http.Client
+	inner *genai.Client
+	model string
+	http  *http.Client
 }
 
 // NewClient creates a new Gemini client configured for Vertex AI.
